@@ -1,0 +1,22 @@
+# Clés API — ne jamais commiter
+.env
+
+# Données brutes et formatées (trop lourdes pour git)
+data/
+
+#MDP et autres
+doc/
+
+# Logs Airflow
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Docker volumes locaux
+postgres-data/
