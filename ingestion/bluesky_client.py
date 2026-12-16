@@ -23,12 +23,22 @@ AUTH_URL = "https://bsky.social/xrpc/com.atproto.server.createSession"
 
 # Lignes de transport franciliennes à surveiller
 TRANSIT_QUERIES = [
+    # Noms officiels des lignes
     "RER A", "RER B", "RER C", "RER D", "RER E",
     "ligne 1", "ligne 2", "ligne 3", "ligne 4", "ligne 5",
     "ligne 6", "ligne 7", "ligne 8", "ligne 9", "ligne 10",
     "ligne 11", "ligne 12", "ligne 13", "ligne 14",
     "Transilien",
-    "RATP retard", "RATP perturbation",
+    # Langage naturel : ancré avec un mot transport pour éviter le bruit
+    "retard RER", "retard métro", "retard RATP", "retard Transilien",
+    "perturbation RER", "perturbation métro", "perturbation RATP",
+    "galère RATP", "galère RER", "galère métro",
+    "incident RATP", "incident RER",
+    "supprimé RATP", "supprimé RER",
+    # Hashtags fréquents
+    "#RERB", "#RERA", "#RATP", "#Transilien",
+    # Gares névralgiques avec contexte transport
+    "Gare du Nord RATP", "Châtelet retard", "La Défense métro",
 ]
 
 # Nombre de posts maximum par requête (limite API : 100)
